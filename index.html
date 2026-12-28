@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HORIZON DRIVE — Open-World Driving Simulator</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b1320'/><path d='M12 42 L24 20 H44 L52 42 Z' fill='%2300d2ff'/></svg>" />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <div id="loading-screen">
+      <div class="brand-badge">OPEN-WORLD DRIVING SIMULATOR</div>
+      <h1 class="brand-title">HORIZON DRIVE</h1>
+      <p class="brand-sub">Realistic Vehicle Physics • Mesh Deformation • Dynamic World & Traffic</p>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar-fill" id="loader-fill"></div>
+      </div>
+      <div id="loading-status">Initializing Rapier3D physics & procedural open world…</div>
+    </div>
+
+    <div id="game-container"></div>
+    <div id="hud-root"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
