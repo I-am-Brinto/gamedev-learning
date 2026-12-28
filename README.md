@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HORIZON DRIVE — Open-World 3D Driving Simulator
 
 A realistic, browser-based 3D open-world driving simulator built with **Three.js (WebGL2 PBR)**, **Rapier3D (WASM rigid-body & narrow-phase contact physics)**, **Web Audio API**, and **Vite**.
@@ -109,3 +110,6 @@ src/
 - **Original Procedural Assets & Audio**: All 3D vehicle bodywork, world architecture, PBR textures, and multi-harmonic Web Audio engine/environmental sounds are 100% original and procedurally generated at runtime — zero copyrighted external models, branding, or audio samples are used. `AssetManager.js` (`GLTFLoader`) is included for dropping in external `.glb`/`.gltf` assets if desired.
 - **Traffic Vehicle Classes**: NPC traffic includes Sedans, Hatchbacks, SUVs, Sports Coupes, Box Trucks, and City Buses running on the shared `VehiclePhysics` rigid-body/raycast-tire simulation; two-wheeled motorcycles and pedestrians are omitted per technical stability guidelines in the specification.
 - **Offline Persistence**: All settings, customized vehicles, unlocked cars, credits, personal bests, and lifetime statistics save automatically to browser `LocalStorage` (no online account / Supabase configuration required).
+=======
+# gamedev-learning
+>>>>>>> 42e65748373923290f42c660ded9b0f1a410fab1
